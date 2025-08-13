@@ -2,17 +2,17 @@
 
 Welcome to the comprehensive technical documentation for the **Remember MCP VS Code Extension**! This wiki contains in-depth guides, discoveries, and implementation details that we've uncovered while building an extension that provides analytics and insights for GitHub Copilot usage.
 
-## 🎯 What This Wiki Contains
+## What This Wiki Contains
 
 This wiki serves as our living knowledge base where we document:
 
-- **🔍 Reverse Engineering Discoveries**: Deep dives into how VS Code and Copilot work internally
-- **📊 Implementation Guides**: Complete technical documentation for extension developers
-- **🧪 Empirical Analysis**: Evidence-based findings from testing and experimentation
-- **🛠️ Best Practices**: Patterns and approaches that work reliably across VS Code versions
-- **🐛 Troubleshooting**: Common issues and debugging techniques
+- **Reverse Engineering Discoveries**: Deep dives into how VS Code and Copilot work internally
+- **Implementation Guides**: Complete technical documentation for extension developers
+- **Empirical Analysis**: Evidence-based findings from testing and experimentation
+- **Best Practices**: Patterns and approaches that work reliably across VS Code versions
+- **Troubleshooting**: Common issues and debugging techniques
 
-## 📚 Technical Documentation
+## Technical Documentation
 
 ### Core Architecture Guides
 
@@ -32,17 +32,17 @@ This wiki serves as our living knowledge base where we document:
 
 *More guides will be added as we discover new aspects of Copilot integration and VS Code extension development.*
 
-## 🚀 About the Extension
+## About the Extension
 
 The **Remember MCP VS Code Extension** provides:
 
-- **📈 Usage Analytics**: Track your Copilot conversations and tool usage
-- **🔍 Session Insights**: Analyze chat patterns and model interactions  
-- **⚡ Real-time Monitoring**: Live updates from your current VS Code window
-- **📊 Historical Analysis**: Comprehensive reports across all your VS Code sessions
-- **🎨 Visual Interface**: Clean, intuitive panel for exploring your data
+- **Usage Analytics**: Track your Copilot conversations and tool usage
+- **Session Insights**: Analyze chat patterns and model interactions  
+- **Real-time Monitoring**: Live updates from your current VS Code window
+- **Historical Analysis**: Comprehensive reports across all your VS Code sessions
+- **Visual Interface**: Clean, intuitive panel for exploring your data
 
-## 🧪 Research & Discovery Process
+## Research & Discovery Process
 
 Our development approach emphasizes:
 
@@ -51,17 +51,17 @@ Our development approach emphasizes:
 3. **Cross-Platform Validation**: Ensuring compatibility across Windows, macOS, and Linux
 4. **Version Compatibility**: Supporting both VS Code Stable and Insiders editions
 
-## 🔗 Quick Navigation
+## Quick Navigation
 
 | Topic | Description | Status |
 |-------|-------------|---------|
-| **[[VS Code Session and Window Architecture Deep Dive]]** | Understanding VS Code's internal architecture | ✅ Complete |
-| **[[VS Code Copilot Chat Session Files Technical Guide]]** | Working with Copilot session data | ✅ Complete |
-| *Extension Development Patterns* | VS Code extension best practices | 🚧 Planned |
-| *Copilot Analytics Engine* | Building usage analytics systems | 🚧 Planned |
-| *Cross-Platform File Monitoring* | File watching across operating systems | 🚧 Planned |
+| **[[VS Code Session and Window Architecture Deep Dive]]** | Understanding VS Code's internal architecture | Complete |
+| **[[VS Code Copilot Chat Session Files Technical Guide]]** | Working with Copilot session data | Complete |
+| *Extension Development Patterns* | VS Code extension best practices | Planned |
+| *Copilot Analytics Engine* | Building usage analytics systems | Planned |
+| *Cross-Platform File Monitoring* | File watching across operating systems | Planned |
 
-## 🤝 Contributing
+## Contributing
 
 This wiki grows with our discoveries! As we implement new features and uncover more about VS Code and Copilot internals, we document our findings here for the benefit of the extension development community.
 
