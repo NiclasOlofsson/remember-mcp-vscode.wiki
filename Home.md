@@ -28,6 +28,16 @@ This wiki serves as our living knowledge base where we document:
 - Cross-platform implementation examples
 - Performance considerations for large datasets
 
+**[[Chat Session File Format]]**
+- Concise canonical schema for `chatSessions/<id>.json`
+- Turn structure, analytics mapping, and pitfalls
+- Separation from editing state & enrichment boundaries
+
+**[[Editing State File Format]]**
+- Fine-grained editing timeline (`linearHistory/stops/entries`)
+- Telemetry correlation (`telemetryInfo.requestId`) and change detection heuristics
+- Enrichment strategy for model request attribution
+
 ### Additional Documentation
 
 *More guides will be added as we discover new aspects of Copilot integration and VS Code extension development.*
@@ -57,6 +67,8 @@ Our development approach emphasizes:
 |-------|-------------|---------|
 | **[[VS Code Session and Window Architecture Deep Dive]]** | Understanding VS Code's internal architecture | Complete |
 | **[[VS Code Copilot Chat Session Files Technical Guide]]** | Working with Copilot session data | Complete |
+| **[[Chat Session File Format]]** | Canonical per-turn chat session schema | Complete |
+| **[[Editing State File Format]]** | Editing timeline & telemetry correlation | Complete |
 | *Extension Development Patterns* | VS Code extension best practices | Planned |
 | *Copilot Analytics Engine* | Building usage analytics systems | Planned |
 | *Cross-Platform File Monitoring* | File watching across operating systems | Planned |
